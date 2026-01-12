@@ -1,0 +1,6 @@
+flask
+spacy
+pdfplumber
+python-docx
+sqlalchemy
+psycopg2-binary
